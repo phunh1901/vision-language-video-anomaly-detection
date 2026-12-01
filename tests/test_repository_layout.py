@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLISHED_NOTEBOOKS = {"V00", "V07", "V20"}
+PUBLISHED_NOTEBOOKS = {"V00", "V07", "V20", "V28", "V32"}
 
 
 def test_canonical_notebooks_are_standalone_and_compile():

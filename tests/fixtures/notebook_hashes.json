@@ -2,16 +2,26 @@
   {
     "version": "V00",
     "notebook": "versions/V00.ipynb",
-    "sha256": "e996612dfbb25707271405f7cfe66440b2d04eb106bb04d3c3c4becdc01a9298"
+    "sha256": "5809bb8d41bad89a0f0bf60bbc2e52f5ae289ca48e456040ecb1a5297f764a9b"
   },
   {
     "version": "V07",
     "notebook": "versions/V07.ipynb",
-    "sha256": "26cd560e6e665b3608d795b2e37505adc71a9594338de0d438efa21d6c7e67e9"
+    "sha256": "be7e26735b23b00194f26e3bfbbc1ee37c7b2006499dacb74bcb06aa39c6dd14"
   },
   {
     "version": "V20",
     "notebook": "versions/V20.ipynb",
-    "sha256": "6859c030be7dc745bb822b1fa4946f6f887457f1107dc122e50ca1fd9da9553e"
+    "sha256": "3ae5cf1243d2a5cfdd6d73698dbc69b14d31a5e377d8c268a2b352f1d83a0261"
+  },
+  {
+    "version": "V28",
+    "notebook": "versions/V28.ipynb",
+    "sha256": "b6b2f14dd1e4d41e1858ccd8e7e5fb65e55451ce603500f2ee9b942e1e798a57"
+  },
+  {
+    "version": "V32",
+    "notebook": "versions/V32.ipynb",
+    "sha256": "a7dc78323781391d5715f8e9928805b04f22e9de3835716de7c48b5f65210027"
   }
 ]
