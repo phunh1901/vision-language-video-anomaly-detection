@@ -1,0 +1,136 @@
+{
+  "schema": "public_vadclip_metric_summary_v1",
+  "version": "V32",
+  "run_or_collection": "run_v_pu2wmg",
+  "verification_level": "read_scalar_metrics_from_saved_JSON; not independently replayed",
+  "metric_scale": "percent (0-100) and milliseconds as recorded in benchmark_summary.json",
+  "archives": [
+    {
+      "filename": "V32_run_v_pu2wmg_ucf_xd_full.zip",
+      "sha256": "e51256b3ccbb5620993b10a8235cb4d0f599d71f75c0cf7be57c99beb55776d2",
+      "included_in_git": false
+    }
+  ],
+  "records": [
+    {
+      "dataset": "ucf",
+      "variant": "v0",
+      "branch": "classification",
+      "metrics_as_recorded": {
+        "roc_auc_pct": 88.01992605166816,
+        "ap_pct": 33.55725526808031,
+        "ano_auc_pct": 70.23225660564671,
+        "mean_ms_per_video": 35.91937396206886,
+        "median_ms_per_video": 35.21874150000315,
+        "p95_ms_per_video": 38.56349955000837
+      },
+      "source_archive": "V32_run_v_pu2wmg_ucf_xd_full.zip",
+      "source_member": "benchmark_summary.json"
+    },
+    {
+      "dataset": "ucf",
+      "variant": "v0_cache_text",
+      "branch": "classification",
+      "metrics_as_recorded": {
+        "roc_auc_pct": 88.0199203337595,
+        "ap_pct": 33.55255208283888,
+        "ano_auc_pct": 70.23224108249568,
+        "mean_ms_per_video": 4.38244488965536,
+        "median_ms_per_video": 3.4848134999663216,
+        "p95_ms_per_video": 6.716917349993425
+      },
+      "source_archive": "V32_run_v_pu2wmg_ucf_xd_full.zip",
+      "source_member": "benchmark_summary.json"
+    },
+    {
+      "dataset": "ucf",
+      "variant": "v0_cache_text_disadj",
+      "branch": "classification",
+      "metrics_as_recorded": {
+        "roc_auc_pct": 88.0199203337595,
+        "ap_pct": 33.55255208283888,
+        "ano_auc_pct": 70.23224108249568,
+        "mean_ms_per_video": 4.075089396551761,
+        "median_ms_per_video": 3.119894500002829,
+        "p95_ms_per_video": 6.722259900007544
+      },
+      "source_archive": "V32_run_v_pu2wmg_ucf_xd_full.zip",
+      "source_member": "benchmark_summary.json"
+    },
+    {
+      "dataset": "ucf",
+      "variant": "v0_uncached",
+      "branch": "classification",
+      "metrics_as_recorded": {
+        "roc_auc_pct": 88.0199203337595,
+        "ap_pct": 33.55255208283888,
+        "ano_auc_pct": 70.23224108249568,
+        "mean_ms_per_video": 37.26486745172478,
+        "median_ms_per_video": 36.55643649997842,
+        "p95_ms_per_video": 40.4923990000043
+      },
+      "source_archive": "V32_run_v_pu2wmg_ucf_xd_full.zip",
+      "source_member": "benchmark_summary.json"
+    },
+    {
+      "dataset": "xd",
+      "variant": "v0",
+      "branch": "branch_2",
+      "metrics_as_recorded": {
+        "roc_auc_pct": 94.68126500995629,
+        "ap_pct": 84.50448809004642,
+        "ano_auc_pct": null,
+        "mean_ms_per_video": 19.73789179124914,
+        "median_ms_per_video": 19.38841449998563,
+        "p95_ms_per_video": 22.203110899968692
+      },
+      "source_archive": "V32_run_v_pu2wmg_ucf_xd_full.zip",
+      "source_member": "benchmark_summary.json"
+    },
+    {
+      "dataset": "xd",
+      "variant": "v0_cache_text",
+      "branch": "branch_2",
+      "metrics_as_recorded": {
+        "roc_auc_pct": 94.68126498093007,
+        "ap_pct": 84.5044876334081,
+        "ano_auc_pct": null,
+        "mean_ms_per_video": 3.2203459374980525,
+        "median_ms_per_video": 2.95282750005299,
+        "p95_ms_per_video": 4.566668899963132
+      },
+      "source_archive": "V32_run_v_pu2wmg_ucf_xd_full.zip",
+      "source_member": "benchmark_summary.json"
+    },
+    {
+      "dataset": "xd",
+      "variant": "v0_cache_text_disadj",
+      "branch": "branch_2",
+      "metrics_as_recorded": {
+        "roc_auc_pct": 94.68126498093007,
+        "ap_pct": 84.5044876334081,
+        "ano_auc_pct": null,
+        "mean_ms_per_video": 2.726489694999543,
+        "median_ms_per_video": 2.3545444999513165,
+        "p95_ms_per_video": 4.436503650026675
+      },
+      "source_archive": "V32_run_v_pu2wmg_ucf_xd_full.zip",
+      "source_member": "benchmark_summary.json"
+    },
+    {
+      "dataset": "xd",
+      "variant": "v0_uncached",
+      "branch": "branch_2",
+      "metrics_as_recorded": {
+        "roc_auc_pct": 94.68126498093007,
+        "ap_pct": 84.5044876334081,
+        "ano_auc_pct": null,
+        "mean_ms_per_video": 20.322618417497296,
+        "median_ms_per_video": 20.035644000017783,
+        "p95_ms_per_video": 22.23966889998223
+      },
+      "source_archive": "V32_run_v_pu2wmg_ucf_xd_full.zip",
+      "source_member": "benchmark_summary.json"
+    }
+  ]
+}
